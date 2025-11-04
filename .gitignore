@@ -50,6 +50,7 @@ htmlcov/
 dmypy.json
 
 # Project specific
+input/
 output/
 *.mp3
 *.wav
