@@ -1,0 +1,15 @@
+google-genai==0.3.0
+python-dotenv==1.0.0
+google-cloud-texttospeech==2.16.5
+edge-tts
+piper-tts
+silero
+torch
+soundfile
+pydub
+sounddevice
+numpy
+ebooklib
+beautifulsoup4
+lxml
+# TTS - потребує Python < 3.12, встановіть окремо якщо потрібно

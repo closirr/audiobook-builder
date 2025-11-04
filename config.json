@@ -1,0 +1,11 @@
+{
+  "voice": "ru-RU-DmitryNeural",
+  "rate": "+5%",
+  "max_part_length": 9000,
+  "start_from_chapter": 12,
+  "parallelize_chapter_parts": true,
+  "max_parallel_parts": 10,
+  "parallelize_chapters": false,
+  "max_parallel_chapters": 3
+}
+
